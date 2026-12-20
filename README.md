@@ -1,16 +1,15 @@
 <p align="center">
-  <img src="assets/header-v3.svg" width="100%" alt="Nguyễn Lâm Bảo Phúc, AI Engineer"/>
+  <img src="assets/header-v4.svg" width="100%" alt="Nguyễn Lâm Bảo Phúc, AI Engineer"/>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter+Tight&weight=700&size=22&pause=1200&color=007BC0&center=true&vCenter=true&width=820&lines=Computer+Vision+%E2%80%A2+AI+Agents+%E2%80%A2+Model+Optimization;From+research+notebook+to+production+API;Open+to+full-time+AI+Engineer+roles" alt="Typing SVG"/>
+  <img src="assets/tagline-v4.svg" width="860" alt="Computer Vision, AI Agents, Model Optimization"/>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/baophuc1204"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/LinkedIn-F0F3F6?style=flat-square&logo=linkedin&logoColor=14171A"><img src="https://img.shields.io/badge/LinkedIn-14171A?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></picture></a>
-  <a href="mailto:nguyenlam.baophuc@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Email-F0F3F6?style=flat-square&logo=gmail&logoColor=14171A"><img src="https://img.shields.io/badge/Email-14171A?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></picture></a>
-  <a href="https://www.facebook.com/phuc.nguyenlambao.9/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Facebook-F0F3F6?style=flat-square&logo=facebook&logoColor=14171A"><img src="https://img.shields.io/badge/Facebook-14171A?style=flat-square&logo=facebook&logoColor=white" alt="Facebook"/></picture></a>
-  <img src="https://komarev.com/ghpvc/?username=BPhucKHMT&color=007BC0&style=flat-square&label=profile+views" alt="Profile views"/>
+  <a href="https://www.linkedin.com/in/baophuc1204"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-v4-dark.svg"><img src="assets/btn-linkedin-v4.svg" height="44" alt="LinkedIn"/></picture></a>
+  <a href="mailto:nguyenlam.baophuc@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-email-v4-dark.svg"><img src="assets/btn-email-v4.svg" height="44" alt="Email"/></picture></a>
+  <a href="https://www.facebook.com/phuc.nguyenlambao.9/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-facebook-v4-dark.svg"><img src="assets/btn-facebook-v4.svg" height="44" alt="Facebook"/></picture></a>
 </p>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-v4-dark.svg"><img src="assets/about-v4.svg" width="100%" alt="About me"/></picture></p>
@@ -28,9 +27,12 @@
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/ppe-v4-dark.svg"><img src="assets/ppe-v4.svg" width="49%" alt="PPE detection accuracy"/></picture>
 </p>
 <p align="center">
+  <a href="https://github.com/BPhucKHMT/Hermes_Business_Agent"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-hermes-v5-dark.svg"><img src="assets/proj-hermes-v5.svg" width="49%" alt="Hermes Business Agent"/></picture></a>
+  <a href="https://github.com/BPhucKHMT/Angle_Embedding"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-angle-v5-dark.svg"><img src="assets/proj-angle-v5.svg" width="49%" alt="AnglE Embeddings"/></picture></a>
   <a href="https://github.com/BPhucKHMT/VA_Count"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-vacount-v5-dark.svg"><img src="assets/proj-vacount-v5.svg" width="49%" alt="VA-Count"/></picture></a>
   <a href="https://github.com/BPhucKHMT/Recommend_Item_ConCung.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-recsys-v5-dark.svg"><img src="assets/proj-recsys-v5.svg" width="49%" alt="ConCung RecSys"/></picture></a>
   <a href="https://github.com/BPhucKHMT/Rag_QABot"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-qabot-v5-dark.svg"><img src="assets/proj-qabot-v5.svg" width="49%" alt="Rag_QABot"/></picture></a>
+  <a href="https://github.com/PhuongQuyen0908/Student-management-system"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-sms-v5-dark.svg"><img src="assets/proj-sms-v5.svg" width="49%" alt="Student Management System"/></picture></a>
   <a href="https://github.com/BPhucKHMT/CS419"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-ir-v5-dark.svg"><img src="assets/proj-ir-v5.svg" width="49%" alt="CS419 Information Retrieval"/></picture></a>
 </p>
 
