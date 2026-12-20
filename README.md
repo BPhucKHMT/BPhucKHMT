@@ -14,9 +14,9 @@
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-v6-dark.svg"><img src="assets/about-v6.svg" width="100%" alt="About me"/></picture></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/impact-v6-dark.svg"><img src="assets/impact-v6.svg" width="100%" alt="Faster, leaner, sharper: before and after results"/></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/impact-v7-dark.svg"><img src="assets/impact-v7.svg" width="100%" alt="Faster, leaner, sharper: before and after results"/></picture></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/experience-v6-dark.svg"><img src="assets/experience-v6.svg" width="100%" alt="Experience timeline"/></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/experience-v7-dark.svg"><img src="assets/experience-v7.svg" width="100%" alt="Experience timeline"/></picture></p>
 
 <p align="center">
   <a href="https://github.com/BPhucKHMT/Multi-Agent-Lecture-QA-System"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-tutor-v5-dark.svg"><img src="assets/proj-tutor-v5.svg" width="49%" alt="AI Tutor for Lecture Videos"/></picture></a>
