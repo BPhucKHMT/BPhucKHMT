@@ -13,30 +13,30 @@
   <img src="https://komarev.com/ghpvc/?username=BPhucKHMT&color=007BC0&style=flat-square&label=profile+views" alt="Profile views"/>
 </p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-v3-dark.svg"><img src="assets/about-v3.svg" width="100%" alt="About me"/></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-v4-dark.svg"><img src="assets/about-v4.svg" width="100%" alt="About me"/></picture></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/impact-v3-dark.svg"><img src="assets/impact-v3.svg" width="100%" alt="Faster, leaner, sharper: before and after results"/></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/impact-v4-dark.svg"><img src="assets/impact-v4.svg" width="100%" alt="Faster, leaner, sharper: before and after results"/></picture></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/experience-v3-dark.svg"><img src="assets/experience-v3.svg" width="100%" alt="Experience timeline"/></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/experience-v4-dark.svg"><img src="assets/experience-v4.svg" width="100%" alt="Experience timeline"/></picture></p>
 
 <p align="center">
-  <a href="https://github.com/BPhucKHMT/Multi-Agent-Lecture-QA-System"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-tutor-v3-dark.svg"><img src="assets/proj-tutor-v3.svg" width="49%" alt="AI Tutor for Lecture Videos"/></picture></a>
-  <a href="https://github.com/BPhucKHMT/PPE_Detection"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-ppe-v3-dark.svg"><img src="assets/proj-ppe-v3.svg" width="49%" alt="Real-Time PPE Monitoring"/></picture></a>
+  <a href="https://github.com/BPhucKHMT/Multi-Agent-Lecture-QA-System"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-tutor-v4-dark.svg"><img src="assets/proj-tutor-v4.svg" width="49%" alt="AI Tutor for Lecture Videos"/></picture></a>
+  <a href="https://github.com/BPhucKHMT/PPE_Detection"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-ppe-v4-dark.svg"><img src="assets/proj-ppe-v4.svg" width="49%" alt="Real-Time PPE Monitoring"/></picture></a>
 </p>
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/rag-v3-dark.svg"><img src="assets/rag-v3.svg" width="49%" alt="AI Tutor RAG quality"/></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/ppe-v3-dark.svg"><img src="assets/ppe-v3.svg" width="49%" alt="PPE detection accuracy"/></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/rag-v4-dark.svg"><img src="assets/rag-v4.svg" width="49%" alt="AI Tutor RAG quality"/></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/ppe-v4-dark.svg"><img src="assets/ppe-v4.svg" width="49%" alt="PPE detection accuracy"/></picture>
 </p>
 <p align="center">
-  <a href="https://github.com/BPhucKHMT/VA_Count"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-vacount-v3-dark.svg"><img src="assets/proj-vacount-v3.svg" width="49%" alt="VA-Count"/></picture></a>
-  <a href="https://github.com/BPhucKHMT/Recommend_Item_ConCung.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-recsys-v3-dark.svg"><img src="assets/proj-recsys-v3.svg" width="49%" alt="ConCung RecSys"/></picture></a>
-  <a href="https://github.com/BPhucKHMT/Rag_QABot"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-qabot-v3-dark.svg"><img src="assets/proj-qabot-v3.svg" width="49%" alt="Rag_QABot"/></picture></a>
-  <a href="https://github.com/BPhucKHMT/CS419"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-ir-v3-dark.svg"><img src="assets/proj-ir-v3.svg" width="49%" alt="CS419 Information Retrieval"/></picture></a>
+  <a href="https://github.com/BPhucKHMT/VA_Count"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-vacount-v4-dark.svg"><img src="assets/proj-vacount-v4.svg" width="49%" alt="VA-Count"/></picture></a>
+  <a href="https://github.com/BPhucKHMT/Recommend_Item_ConCung.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-recsys-v4-dark.svg"><img src="assets/proj-recsys-v4.svg" width="49%" alt="ConCung RecSys"/></picture></a>
+  <a href="https://github.com/BPhucKHMT/Rag_QABot"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-qabot-v4-dark.svg"><img src="assets/proj-qabot-v4.svg" width="49%" alt="Rag_QABot"/></picture></a>
+  <a href="https://github.com/BPhucKHMT/CS419"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-ir-v4-dark.svg"><img src="assets/proj-ir-v4.svg" width="49%" alt="CS419 Information Retrieval"/></picture></a>
 </p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-v3-dark.svg"><img src="assets/stack-v3.svg" width="100%" alt="Tech stack"/></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-v5-dark.svg"><img src="assets/stack-v5.svg" width="100%" alt="Tech stack"/></picture></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/honors-v3-dark.svg"><img src="assets/honors-v3.svg" width="100%" alt="Honors and awards"/></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/honors-v4-dark.svg"><img src="assets/honors-v4.svg" width="100%" alt="Honors and awards"/></picture></p>
 
 <p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=BPhucKHMT&bg_color=00000000&hide_border=true&show_icons=true&title_color=F0F3F6&text_color=9198A1&icon_color=E20015&ring_color=3D9BE0"><img src="https://github-readme-stats.vercel.app/api?username=BPhucKHMT&bg_color=00000000&hide_border=true&show_icons=true&title_color=14171A&text_color=5F6770&icon_color=E20015&ring_color=007BC0" height="165" alt="GitHub stats"/></picture>
