@@ -20,18 +20,18 @@
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/experience-v4-dark.svg"><img src="assets/experience-v4.svg" width="100%" alt="Experience timeline"/></picture></p>
 
 <p align="center">
-  <a href="https://github.com/BPhucKHMT/Multi-Agent-Lecture-QA-System"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-tutor-v4-dark.svg"><img src="assets/proj-tutor-v4.svg" width="49%" alt="AI Tutor for Lecture Videos"/></picture></a>
-  <a href="https://github.com/BPhucKHMT/PPE_Detection"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-ppe-v4-dark.svg"><img src="assets/proj-ppe-v4.svg" width="49%" alt="Real-Time PPE Monitoring"/></picture></a>
+  <a href="https://github.com/BPhucKHMT/Multi-Agent-Lecture-QA-System"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-tutor-v5-dark.svg"><img src="assets/proj-tutor-v5.svg" width="49%" alt="AI Tutor for Lecture Videos"/></picture></a>
+  <a href="https://github.com/BPhucKHMT/PPE_Detection"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-ppe-v5-dark.svg"><img src="assets/proj-ppe-v5.svg" width="49%" alt="Real-Time PPE Monitoring"/></picture></a>
 </p>
 <p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/rag-v4-dark.svg"><img src="assets/rag-v4.svg" width="49%" alt="AI Tutor RAG quality"/></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/ppe-v4-dark.svg"><img src="assets/ppe-v4.svg" width="49%" alt="PPE detection accuracy"/></picture>
 </p>
 <p align="center">
-  <a href="https://github.com/BPhucKHMT/VA_Count"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-vacount-v4-dark.svg"><img src="assets/proj-vacount-v4.svg" width="49%" alt="VA-Count"/></picture></a>
-  <a href="https://github.com/BPhucKHMT/Recommend_Item_ConCung.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-recsys-v4-dark.svg"><img src="assets/proj-recsys-v4.svg" width="49%" alt="ConCung RecSys"/></picture></a>
-  <a href="https://github.com/BPhucKHMT/Rag_QABot"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-qabot-v4-dark.svg"><img src="assets/proj-qabot-v4.svg" width="49%" alt="Rag_QABot"/></picture></a>
-  <a href="https://github.com/BPhucKHMT/CS419"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-ir-v4-dark.svg"><img src="assets/proj-ir-v4.svg" width="49%" alt="CS419 Information Retrieval"/></picture></a>
+  <a href="https://github.com/BPhucKHMT/VA_Count"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-vacount-v5-dark.svg"><img src="assets/proj-vacount-v5.svg" width="49%" alt="VA-Count"/></picture></a>
+  <a href="https://github.com/BPhucKHMT/Recommend_Item_ConCung.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-recsys-v5-dark.svg"><img src="assets/proj-recsys-v5.svg" width="49%" alt="ConCung RecSys"/></picture></a>
+  <a href="https://github.com/BPhucKHMT/Rag_QABot"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-qabot-v5-dark.svg"><img src="assets/proj-qabot-v5.svg" width="49%" alt="Rag_QABot"/></picture></a>
+  <a href="https://github.com/BPhucKHMT/CS419"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-ir-v5-dark.svg"><img src="assets/proj-ir-v5.svg" width="49%" alt="CS419 Information Retrieval"/></picture></a>
 </p>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-v5-dark.svg"><img src="assets/stack-v5.svg" width="100%" alt="Tech stack"/></picture></p>
