@@ -12,11 +12,11 @@
   <a href="https://www.facebook.com/phuc.nguyenlambao.9/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-facebook-v4-dark.svg"><img src="assets/btn-facebook-v4.svg" height="44" alt="Facebook"/></picture></a>
 </p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-v4-dark.svg"><img src="assets/about-v4.svg" width="100%" alt="About me"/></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-v6-dark.svg"><img src="assets/about-v6.svg" width="100%" alt="About me"/></picture></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/impact-v4-dark.svg"><img src="assets/impact-v4.svg" width="100%" alt="Faster, leaner, sharper: before and after results"/></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/impact-v6-dark.svg"><img src="assets/impact-v6.svg" width="100%" alt="Faster, leaner, sharper: before and after results"/></picture></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/experience-v4-dark.svg"><img src="assets/experience-v4.svg" width="100%" alt="Experience timeline"/></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/experience-v6-dark.svg"><img src="assets/experience-v6.svg" width="100%" alt="Experience timeline"/></picture></p>
 
 <p align="center">
   <a href="https://github.com/BPhucKHMT/Multi-Agent-Lecture-QA-System"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-tutor-v5-dark.svg"><img src="assets/proj-tutor-v5.svg" width="49%" alt="AI Tutor for Lecture Videos"/></picture></a>
@@ -36,9 +36,9 @@
   <a href="https://github.com/BPhucKHMT/CS419"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-ir-v5-dark.svg"><img src="assets/proj-ir-v5.svg" width="49%" alt="CS419 Information Retrieval"/></picture></a>
 </p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-v5-dark.svg"><img src="assets/stack-v5.svg" width="100%" alt="Tech stack"/></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-v6-dark.svg"><img src="assets/stack-v6.svg" width="100%" alt="Tech stack"/></picture></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/honors-v4-dark.svg"><img src="assets/honors-v4.svg" width="100%" alt="Honors and awards"/></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/honors-v6-dark.svg"><img src="assets/honors-v6.svg" width="100%" alt="Honors and awards"/></picture></p>
 
 <p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=BPhucKHMT&bg_color=00000000&hide_border=true&show_icons=true&title_color=F0F3F6&text_color=9198A1&icon_color=E20015&ring_color=3D9BE0"><img src="https://github-readme-stats.vercel.app/api?username=BPhucKHMT&bg_color=00000000&hide_border=true&show_icons=true&title_color=14171A&text_color=5F6770&icon_color=E20015&ring_color=007BC0" height="165" alt="GitHub stats"/></picture>
