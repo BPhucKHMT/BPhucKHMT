@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=007BC0&center=true&vCenter=true&width=650&lines=AI+Engineer+%7C+Computer+Vision+%26+AI+Agents+%F0%9F%A4%96;RAG+%E2%80%A2+Agentic+AI+%E2%80%A2+Context+Engineering+%F0%9F%A7%A0;Real-time+CV+with+YOLO%2C+RF-DETR+%26+TensorRT+%E2%9A%A1;Final-year+CS+%40+UIT+%E2%80%A2+Open+to+full-time+roles+%F0%9F%9A%80" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=007BC0&center=true&vCenter=true&width=820&lines=AI+Engineer+%7C+Computer+Vision+%26+AI+Agents+%F0%9F%A4%96;RAG+%E2%80%A2+Agentic+AI+%E2%80%A2+Context+Engineering+%F0%9F%A7%A0;Real-time+CV+with+YOLO%2C+RF-DETR+%26+TensorRT+%E2%9A%A1;Final-year+CS+%40+UIT+%E2%80%A2+Open+to+full-time+roles+%F0%9F%9A%80" alt="Typing SVG"/>
 </p>
 
 <p align="center">
@@ -19,7 +19,7 @@
 ## Impact at a Glance
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/impact-dark.svg"><img src="assets/impact.svg" width="100%" alt="Before and after: assistant latency 3.8s to 1.3s, routing 1.5s to 0.5s, about 3x fewer agent input tokens, PPE throughput 5-10 to 15-30 FPS, QR decoding 62.7% to 72.2%"/></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/impact-v2-dark.svg"><img src="assets/impact-v2.svg" width="100%" alt="Before and after: assistant latency 3.8s to 1.3s, routing 1.5s to 0.5s, about 3x fewer agent input tokens, PPE throughput 5-10 to 15-30 FPS, QR decoding 62.7% to 72.2%"/></picture>
 </p>
 
 <img src="assets/divider.svg" width="100%"/>
@@ -104,8 +104,8 @@ Fine-tuned RF-DETR to **74.6% mAP@50** on SH17, beating YOLOv9e/v11/v12. Deep SO
 TensorRT + frame skipping for **15–30 FPS**.
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/rag-dark.svg"><img src="assets/rag.svg" width="49%" alt="AI Tutor RAG quality chart"/></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/ppe-dark.svg"><img src="assets/ppe.svg" width="49%" alt="PPE detection mAP@50 chart"/></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/rag-v2-dark.svg"><img src="assets/rag-v2.svg" width="49%" alt="AI Tutor RAG quality chart"/></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/ppe-v2-dark.svg"><img src="assets/ppe-v2.svg" width="49%" alt="PPE detection mAP@50 chart"/></picture>
 </p>
 
 <p align="center">
@@ -145,10 +145,6 @@ TensorRT + frame skipping for **15–30 FPS**.
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=BPhucKHMT&hide_border=true&background=00000000&ring=007BC0&fire=E20015&currStreakLabel=007BC0&sideLabels=808B96&dates=808B96&stroke=808B96" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=BPhucKHMT&bg_color=00000000&color=808B96&line=007BC0&point=E20015&area=true&area_color=007BC0&hide_border=true" width="95%"/>
 </p>
 
 <img src="assets/divider.svg" width="100%"/>
