@@ -19,7 +19,7 @@
 ## Impact at a Glance
 
 <p align="center">
-  <img src="assets/impact.svg" width="100%" alt="Before and after: assistant latency 3.8s to 1.3s, routing 1.5s to 0.5s, about 3x fewer agent input tokens, PPE throughput 5-10 to 15-30 FPS, QR decoding 62.7% to 72.2%"/>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/impact-dark.svg"><img src="assets/impact.svg" width="100%" alt="Before and after: assistant latency 3.8s to 1.3s, routing 1.5s to 0.5s, about 3x fewer agent input tokens, PPE throughput 5-10 to 15-30 FPS, QR decoding 62.7% to 72.2%"/></picture>
 </p>
 
 <img src="assets/divider.svg" width="100%"/>
@@ -104,8 +104,8 @@ Fine-tuned RF-DETR to **74.6% mAP@50** on SH17, beating YOLOv9e/v11/v12. Deep SO
 TensorRT + frame skipping for **15–30 FPS**.
 
 <p align="center">
-  <img src="assets/rag.svg" width="49%" alt="AI Tutor RAG quality chart"/>
-  <img src="assets/ppe.svg" width="49%" alt="PPE detection mAP@50 chart"/>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/rag-dark.svg"><img src="assets/rag.svg" width="49%" alt="AI Tutor RAG quality chart"/></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/ppe-dark.svg"><img src="assets/ppe.svg" width="49%" alt="PPE detection mAP@50 chart"/></picture>
 </p>
 
 <p align="center">
@@ -139,7 +139,7 @@ TensorRT + frame skipping for **15–30 FPS**.
 ## GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=BPhucKHMT&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=00000000&title_color=007BC0&icon_color=E20015&text_color=808B96&ring_color=E20015" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=BPhucKHMT&show_icons=true&hide_border=true&bg_color=00000000&title_color=007BC0&icon_color=E20015&text_color=808B96&ring_color=E20015" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BPhucKHMT&layout=compact&langs_count=8&hide_border=true&bg_color=00000000&title_color=007BC0&text_color=808B96" />
 </p>
 
