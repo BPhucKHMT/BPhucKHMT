@@ -7,6 +7,7 @@
 </p>
 
 <p align="center">
+  <a href="https://nguyenlambaophuc-portfolio.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-portfolio-v4-dark.svg"><img src="assets/btn-portfolio-v4.svg" height="44" alt="Portfolio"/></picture></a>
   <a href="https://www.linkedin.com/in/baophuc1204"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-v4-dark.svg"><img src="assets/btn-linkedin-v4.svg" height="44" alt="LinkedIn"/></picture></a>
   <a href="mailto:nguyenlam.baophuc@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-email-v4-dark.svg"><img src="assets/btn-email-v4.svg" height="44" alt="Email"/></picture></a>
   <a href="https://www.facebook.com/phuc.nguyenlambao.9/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-facebook-v4-dark.svg"><img src="assets/btn-facebook-v4.svg" height="44" alt="Facebook"/></picture></a>
